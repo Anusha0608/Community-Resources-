@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commonplace — Community Resource Booking</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="app.js" defer></script>
+
+  <style>
+    body{
+      background-image: url('image.avif') ;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      opacity: 200%;
+
+     /* image is glued to window so we can see even when we scroll down so fixed is used */
+      background-attachment: fixed;
+
+    }
+  </style>
+
+  
+
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="brand">common<span>place</span></div>
+      <div class="role-switch" id="roleSwitch" aria-label="Choose dashboard"></div>
+    </header>
+    <main id="app"></main>
+  </div>
+   
+</body>
+</html>
